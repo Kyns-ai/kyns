@@ -79,7 +79,7 @@
     "js-cookie": "^3.0.5",
     "librechat-data-provider": "*",
     "lodash": "^4.17.23",
-    "lucide-react": "^0.394.0",
+    "lucide-react": "^1.88.0",
     "match-sorter": "^8.1.0",
     "mermaid": "^11.13.0",
     "micromark-extension-llm-math": "^3.1.0",
